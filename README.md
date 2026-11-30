@@ -27,47 +27,50 @@
 <div align="center">
 
 <!-- STATS_START -->
-**Total problems solved:** `114`  
+**Total problems solved:** `124`  
 
-**Last updated (UTC):** `2026-11-27 17:35:54`
+**Last updated (UTC):** `2026-11-30 18:07:54`
 
 ### Difficulty breakdown
 
 | Difficulty | Count |
 |-----------|-------|
-| Easy | 85 |
+| Easy | 88 |
 | Hard | 1 |
-| Medium | 28 |
+| Medium | 35 |
 
 ### Tag / topic breakdown
 
 | Topic / Tag | Count |
 |------------|-------|
-| Array | 54 |
-| Math | 39 |
-| String | 23 |
+| Array | 58 |
+| Math | 42 |
+| String | 24 |
 | Two Pointers | 18 |
 | Hash Table | 17 |
 | Linked List | 16 |
 | Recursion | 10 |
+| Simulation | 8 |
 | Stack | 7 |
 | Bit Manipulation | 7 |
-| Simulation | 7 |
+| Dynamic Programming | 6 |
 | Sorting | 6 |
 | Prefix Sum | 6 |
 | Counting | 5 |
+| Number Theory | 5 |
 | Hash Map | 3 |
 | Greedy | 3 |
-| Number Theory | 3 |
 | Divide and Conquer | 2 |
 | DP | 2 |
-| Dynamic Programming | 2 |
 | Memoization | 2 |
 | Binary Search | 2 |
 | Heap (Priority Queue) | 1 |
 | Merge Sort | 1 |
 | Tournament Sort | 1 |
 | String Matching | 1 |
+| Breadth-First Search | 1 |
+| Knapsack Problem | 1 |
+| Complete Knapsack | 1 |
 | Brainteaser | 1 |
 | Queue | 1 |
 | Sliding Window | 1 |
