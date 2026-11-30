@@ -1,0 +1,12 @@
+{
+  "id": 279,
+  "title": "Perfect Squares",
+  "difficulty": "Medium",
+  "tags": [
+    "Math",
+    "Dynamic Programming",
+    "Breadth-First Search",
+    "Knapsack Problem",
+    "Complete Knapsack"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": 198,
+  "title": "House Robber",
+  "difficulty": "Medium",
+  "tags": [
+    "Array",
+    "Dynamic Programming"
+  ]
+}
