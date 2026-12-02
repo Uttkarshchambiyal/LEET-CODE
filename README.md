@@ -27,9 +27,9 @@
 <div align="center">
 
 <!-- STATS_START -->
-**Total problems solved:** `125`  
+**Total problems solved:** `126`  
 
-**Last updated (UTC):** `2026-12-01 17:56:16`
+**Last updated (UTC):** `2026-12-02 18:01:21`
 
 ### Difficulty breakdown
 
@@ -37,22 +37,22 @@
 |-----------|-------|
 | Easy | 89 |
 | Hard | 1 |
-| Medium | 35 |
+| Medium | 36 |
 
 ### Tag / topic breakdown
 
 | Topic / Tag | Count |
 |------------|-------|
-| Array | 59 |
+| Array | 60 |
 | Math | 42 |
 | String | 24 |
 | Two Pointers | 18 |
 | Hash Table | 17 |
 | Linked List | 16 |
 | Recursion | 10 |
+| Dynamic Programming | 8 |
 | Simulation | 8 |
 | Stack | 7 |
-| Dynamic Programming | 7 |
 | Bit Manipulation | 7 |
 | Sorting | 6 |
 | Prefix Sum | 6 |
