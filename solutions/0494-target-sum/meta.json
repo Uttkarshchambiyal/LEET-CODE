@@ -1,0 +1,10 @@
+{
+  "id": 494,
+  "title": "Target Sum",
+  "difficulty": "Medium",
+  "tags": [
+    "Array",
+    "Dynamic Programming",
+    "Backtracking"
+  ]
+}
