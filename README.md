@@ -27,30 +27,30 @@
 <div align="center">
 
 <!-- STATS_START -->
-**Total problems solved:** `127`  
+**Total problems solved:** `131`  
 
-**Last updated (UTC):** `2026-12-03 18:08:29`
+**Last updated (UTC):** `2026-12-04 17:33:35`
 
 ### Difficulty breakdown
 
 | Difficulty | Count |
 |-----------|-------|
-| Easy | 89 |
+| Easy | 90 |
 | Hard | 1 |
-| Medium | 37 |
+| Medium | 40 |
 
 ### Tag / topic breakdown
 
 | Topic / Tag | Count |
 |------------|-------|
-| Array | 61 |
+| Array | 62 |
 | Math | 42 |
 | String | 24 |
-| Two Pointers | 18 |
+| Two Pointers | 19 |
+| Linked List | 18 |
 | Hash Table | 17 |
-| Linked List | 16 |
 | Recursion | 10 |
-| Dynamic Programming | 9 |
+| Dynamic Programming | 10 |
 | Simulation | 8 |
 | Stack | 7 |
 | Bit Manipulation | 7 |
@@ -64,15 +64,16 @@
 | DP | 2 |
 | Memoization | 2 |
 | Binary Search | 2 |
+| Knapsack Problem | 2 |
 | Heap (Priority Queue) | 1 |
 | Merge Sort | 1 |
 | Tournament Sort | 1 |
 | String Matching | 1 |
 | Breadth-First Search | 1 |
-| Knapsack Problem | 1 |
 | Complete Knapsack | 1 |
 | Brainteaser | 1 |
 | Queue | 1 |
+| 0-1 Knapsack | 1 |
 | Backtracking | 1 |
 | Sliding Window | 1 |
 | Monotonic Stack | 1 |
